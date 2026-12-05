@@ -1,0 +1,6 @@
+@AlmacenCosmeticos_HostAddress = http://localhost:5209
+
+GET {{AlmacenCosmeticos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
